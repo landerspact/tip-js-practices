@@ -1,6 +1,6 @@
 "use strict";
 
-const studentName = "Лоханов Даниил Андреевич";
+const studentName = "Голубев Владислав Олегович";
 const groupName = "ЭФБО-15-25";
 const practiceNumber = 1;
 
